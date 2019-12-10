@@ -1,1 +1,1 @@
-![Server Model](https://user-images.githubusercontent.com/11845893/69283448-60a38680-0be4-11ea-933c-bb0723c0c566.png)
+![Server Model](https://user-images.githubusercontent.com/11845893/70485538-28a6a980-1ae7-11ea-8743-f95e6e2a44ce.png)
