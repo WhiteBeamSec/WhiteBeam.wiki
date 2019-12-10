@@ -1,1 +1,1 @@
-![Cryptography](https://user-images.githubusercontent.com/11845893/70486165-b8992300-1ae8-11ea-95ee-0b54a1a4e3f0.png)
+![Cryptography](https://user-images.githubusercontent.com/11845893/70486363-715f6200-1ae9-11ea-8659-87164126b1cc.png)
