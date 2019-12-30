@@ -1,3 +1,5 @@
+![WhiteBeam](https://gist.githubusercontent.com/noproto/ea7d62cd578afdd1bac2e96078c0e6b2/raw/cf895a5fef1f2295671653ece9155f4e1f0478e4/WhiteBeam.svg?sanitize=true)
+
 # Overview
 
 WhiteBeam is a cross platform, slim, secure, and open source EDR (Endpoint Detection and Response) program featuring application whitelisting. Core principles of our community-based solution are:
