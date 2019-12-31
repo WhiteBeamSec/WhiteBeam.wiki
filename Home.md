@@ -6,7 +6,7 @@ WhiteBeam is a cross platform, slim, secure, and open source EDR (Endpoint Detec
 
 1. **Given enough eyes, all bugs are shallow**:
 The WhiteBeam client, protocol, and configuration are not obscured. We have identified multiple critical zerodays in leading closed source EDR software that bypass enforcement and/or permit local privilege escalation through the EDR client itself.
-We encourage hacking WhiteBeam. We have a bug bounty challenge server, run honeypots with WhiteBeam, and work alongside researchers to discover vulnerabilities. For more information, see the [SECURITY](https://github.com/noproto/WhiteBeam/blob/master/SECURITY.md) file.
+We encourage hacking WhiteBeam. We have a bug bounty challenge server, run honeypots with WhiteBeam, and work alongside researchers to discover vulnerabilities. For more information, see the [Security Policy](https://github.com/noproto/WhiteBeam/security/policy).
 
 2. **WhiteBeam is free**:
 The WhiteBeam client and managed solution is free and works with local configuration.
