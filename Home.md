@@ -12,6 +12,5 @@ We encourage hacking WhiteBeam. We have a bug bounty challenge server, run honey
 The WhiteBeam client and managed solution is free and works with local configuration.
 We separately offer an enterprise management server and support plans for WhiteBeam.
 
-3. **Dynamic library loading is more effective than LKM/LSM**:
-Leading EDR software commonly runs at the kernel level. This increases the attack surface of well-tested and open source kernel code, requires the vendor to publish updated versions for each kernel release (which can take months delaying security fixes), and risks kernel instability. We also found it frequently wasn't able to block malicious binaries from running.
-WhiteBeam can be compiled once and used across many different platforms. It maintains the speed and security of LKM/LSM software, while not interfering with the kernel.
+3. **Library interposition is a better approach than LKM/LSM/bcc/eBPF/uprobes**:
+Leading EDR software commonly runs at the kernel level. This increases the attack surface of battle tested kernel code, requires the vendor to publish updated versions for each kernel release (which can take months delaying security fixes), and risks kernel instability. We've tested multiple security products, which fail to detect and/or prevent bypasses from taking place. bcc/eBPF/uprobes in particular introduce race conditions between the event of the malware being executed and when the security software can respond.
