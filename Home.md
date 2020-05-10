@@ -1,4 +1,23 @@
-![WhiteBeam](https://gist.githubusercontent.com/noproto/ea7d62cd578afdd1bac2e96078c0e6b2/raw/cf895a5fef1f2295671653ece9155f4e1f0478e4/WhiteBeam.svg?sanitize=true)
+<!---
+WhiteBeam Client
+
+Open source EDR with application whitelisting
+
+Copyright 2020, WhiteBeam Security, Inc.
+--->
+<img src="https://raw.githubusercontent.com/gist/noproto/f858188c6201b9a7e4ac99157c2546ba/raw/f34a53aa2fc2ea6c3af8a26af43385719318640f/WhiteBeamShield.svg" alt="WhiteBeam Logo" align="right" width="17%" hspace="50"/>
+<p align="left">
+<img src="https://gist.githubusercontent.com/noproto/f858188c6201b9a7e4ac99157c2546ba/raw/37f3b631bbea096926d28cebdcee15654f6fe847/WhiteBeamTextOnly.svg" alt="WhiteBeam">
+<br>
+Open source EDR: Wiki
+<br><br><br>
+<a href="https://github.com/WhiteBeamSec/WhiteBeam/releases" title="Releases"><img src="https://img.shields.io/github/v/tag/WhiteBeamSec/WhiteBeam.svg?style=for-the-badge&label=release&color=blue" alt="Latest Release"></a>
+<a href="https://github.com/WhiteBeamSec/WhiteBeam/blob/master/LICENSE.md" title="License"><img src="https://img.shields.io/badge/LICENSE-CC--BY--NC-blue?style=for-the-badge" alt="CC-BY-NC 4.0 Licensed"></a>
+<a href="https://github.com/WhiteBeamSec/WhiteBeam/security/policy" title="Security"><img src="https://img.shields.io/badge/bounty-$5K-green?style=for-the-badge" alt="Bounty $5K"></a>
+<a href="https://discord.gg/GYSVqYx" target="_blank" title="Chat"><img src="https://img.shields.io/discord/641744447289294859?style=for-the-badge" alt="Chat"></a>
+</p>
+
+---
 
 # Overview
 
@@ -8,7 +27,7 @@ WhiteBeam is a cross platform, slim, secure, and open source EDR (Endpoint Detec
 The WhiteBeam client, protocol, and configuration are not obscured. We have identified multiple critical zerodays in leading closed source EDR software that bypass enforcement and/or permit local privilege escalation through the EDR client itself.
 We encourage hacking WhiteBeam. We have a bug bounty challenge server, run honeypots with WhiteBeam, and work alongside researchers to discover vulnerabilities. For more information, see the [Security Policy](https://github.com/WhiteBeamSec/WhiteBeam/security/policy).
 
-2. **WhiteBeam is free**:
+2. **WhiteBeam is free for non-commercial use**:
 The WhiteBeam client and managed solution is free and works with local configuration.
 We separately offer an enterprise management server and support plans for WhiteBeam.
 
