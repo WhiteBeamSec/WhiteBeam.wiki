@@ -27,9 +27,9 @@ WhiteBeam is a cross platform, slim, secure, and open source EDR (Endpoint Detec
 The WhiteBeam client, protocol, and configuration are not obscured. We have identified multiple critical zerodays in leading closed source EDR software that bypass enforcement and/or permit local privilege escalation through the EDR client itself.
 We encourage hacking WhiteBeam. We have a bug bounty challenge server, run honeypots with WhiteBeam, and work alongside researchers to discover vulnerabilities. For more information, see the [Security Policy](https://github.com/WhiteBeamSec/WhiteBeam/security/policy).
 
-2. **WhiteBeam is free for non-commercial use**:
-The WhiteBeam client and managed solution is free and works with local configuration.
+2. **WhiteBeam is free**:
+The WhiteBeam client and managed solution is free for non-commercial use and works with local configuration.
 We separately offer an enterprise management server and support plans for WhiteBeam.
 
-3. **Library interposition is a better approach than LKM/LSM/bcc/eBPF/uprobes**:
-Leading EDR software commonly runs at the kernel level. This increases the attack surface of battle tested kernel code, requires the vendor to publish updated versions for each kernel release (which can take months delaying security fixes), and risks kernel instability. We've tested multiple security products, which fail to detect and/or prevent bypasses from taking place. bcc/eBPF/uprobes in particular introduce race conditions between the event of the malware being executed and when the security software can respond.
+3. **Library interposition is the most effective way to stop malware**:
+Leading EDR software commonly runs at the kernel level. This increases the attack surface of battle tested kernel code, requires the vendor to publish updated versions for each kernel release (which can take months delaying security fixes), and risks kernel instability. We've tested multiple security products, which fail to detect and/or prevent bypasses from taking place. Outside of the kernel, bcc/eBPF/uprobes introduce fundamental race conditions between the event of the malware being executed and when the security software can respond.
