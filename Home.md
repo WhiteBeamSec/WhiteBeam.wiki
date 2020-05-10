@@ -28,7 +28,7 @@ The WhiteBeam client, protocol, and configuration are not obscured. We have iden
 We encourage hacking WhiteBeam. We have a bug bounty challenge server, run honeypots with WhiteBeam, and work alongside researchers to discover vulnerabilities. For more information, see the [Security Policy](https://github.com/WhiteBeamSec/WhiteBeam/security/policy).
 
 2. **WhiteBeam is free for non-commercial use**:
-The WhiteBeam client and managed solution is free for non-commercial use and works with local configuration.
+The WhiteBeam client and managed solution is free (for non-commercial use) and works with local configuration.
 We separately offer an enterprise management server and support plans for WhiteBeam.
 
 3. **Library interposition is the most effective way to stop malware**:
