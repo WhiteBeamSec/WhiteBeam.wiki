@@ -9,11 +9,10 @@ Copyright 2020, WhiteBeam Security, Inc.
 <p align="left">
 <img src="https://gist.githubusercontent.com/noproto/f858188c6201b9a7e4ac99157c2546ba/raw/37f3b631bbea096926d28cebdcee15654f6fe847/WhiteBeamTextOnly.svg" alt="WhiteBeam">
 <br>
-Open source EDR: Wiki
+Transparent endpoint security: Wiki
 <br><br><br>
 <a href="https://github.com/WhiteBeamSec/WhiteBeam/releases" title="Releases"><img src="https://img.shields.io/github/v/tag/WhiteBeamSec/WhiteBeam.svg?style=for-the-badge&label=release&color=blue" alt="Latest Release"></a>
-<a href="https://github.com/WhiteBeamSec/WhiteBeam/blob/master/LICENSE.md" title="License"><img src="https://img.shields.io/badge/LICENSE-CC--BY--NC-blue?style=for-the-badge" alt="CC-BY-NC 4.0 Licensed"></a>
-<a href="https://github.com/WhiteBeamSec/WhiteBeam/security/policy" title="Security"><img src="https://img.shields.io/badge/bounty-$5K-green?style=for-the-badge" alt="Bounty $5K"></a>
+<a href="https://github.com/WhiteBeamSec/WhiteBeam/security/policy" title="Security"><img src="https://img.shields.io/badge/bounty-$5,000-blue?style=for-the-badge" alt="Bounty $5,000"></a>
 <a href="https://discord.gg/GYSVqYx" target="_blank" title="Chat"><img src="https://img.shields.io/discord/641744447289294859?style=for-the-badge" alt="Chat"></a>
 </p>
 
@@ -21,7 +20,7 @@ Open source EDR: Wiki
 
 # Overview
 
-WhiteBeam is a cross platform, slim, secure, and open source EDR (Endpoint Detection and Response) program featuring application whitelisting. Core principles of our community-based solution are:
+WhiteBeam is a cross platform, slim, and secure EDR (Endpoint Detection and Response) program. Core principles of our community-based solution are:
 
 1. **Given enough eyes, all bugs are shallow**:
 The WhiteBeam client, protocol, and configuration are not obscured. We have identified multiple critical zerodays in leading closed source EDR software that bypass enforcement and/or permit local privilege escalation through the EDR client itself.
