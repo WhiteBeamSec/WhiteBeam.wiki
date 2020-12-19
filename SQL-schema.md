@@ -1,1 +1,1 @@
-![SQL schema](https://user-images.githubusercontent.com/11845893/85207111-9e8c9880-b2f4-11ea-9ed0-c24a12e22457.png)
+![SQL schema](https://user-images.githubusercontent.com/11845893/102696615-a1ae0600-41fd-11eb-9a66-68c314b92dbc.png)
