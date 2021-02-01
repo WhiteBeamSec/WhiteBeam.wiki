@@ -1,1 +1,1 @@
-![Code layout](https://user-images.githubusercontent.com/11845893/102696671-ed60af80-41fd-11eb-9a01-6408743ce946.png)
+![Code layout](https://user-images.githubusercontent.com/11845893/106516997-e0460a00-64a5-11eb-945d-00912115e4a2.png)
