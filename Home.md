@@ -33,9 +33,9 @@ We separately offer an enterprise management server and support plans for WhiteB
 3. **Library interposition is the most effective way to stop malware**:
 Introducing EDR software at the kernel level increases the attack surface of battle tested kernel code, requires the vendor to publish updated versions for each kernel release (which can take months delaying security fixes) and/or severely limit compatibility, and risks kernel instability. bcc/eBPF/uprobes are generally read-only (and therefore have fundamental race conditions in detection/response) and cannot operate in containers.
 
-4. **Avoid antipattern of two line of defenses that fall at the same time**
+4. **Avoid antipattern of two line of defenses that fall at the same time**:
 Security shouldn't be redundant. Consider a source URL of the whitelist stored in the client database. If the database is compromised and unauthorized entries are added, the source URL can just as easily provide misleading information. In other words, it was never another line of defense. It only serves to introduce more attack surface.
 Adding a footnote in the documentation that the source URL isn't trusted is also a bad practice, leading to..
 
-5. **No confusing features or footguns**
+5. **No confusing features or footguns**:
 Advanced acronyms or language, features buried in the documentation, and introducing obscure ways to use WhiteBeam are all discouraged. Instead of "FD", use "FileDescriptor". Instead of "envp", use "Environment". Having clear code is important to help security researchers understand and test it.
