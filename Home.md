@@ -38,4 +38,4 @@ Security shouldn't be redundant. Consider a source URL of the whitelist stored i
 Adding a footnote in the documentation that the source URL isn't trusted is also a bad practice, leading to..
 
 5. **No confusing features or footguns**:
-Advanced acronyms or language, features buried in the documentation, and introducing obscure ways to use WhiteBeam are all discouraged. Instead of "FD", use "FileDescriptor". Instead of "envp", use "Environment". Having clear code is important to help security researchers understand and test it.
+Advanced acronyms or language, features buried in the documentation, and introducing obscure ways to use WhiteBeam are all discouraged. Instead of "FD", use "FileDescriptor". Instead of "envp", use "Environment". Having clear, terse code is important to help security researchers understand and test it.
